@@ -1,5 +1,8 @@
 # daily_lab
-daily experiments with C++ code
+
+### daily experiments with C++ code
+------------------------------------
+make simples realisation of ecs in my own interpretation; result: success compiled and works; easy to maintain. will work on it more.
 
 13 min; program greeting; status success.
 
